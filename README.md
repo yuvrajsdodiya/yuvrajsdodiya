@@ -1,163 +1,157 @@
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:05070D,55:073642,100:00E5FF&text=YUVRAJ%20SINGH%20DODIYA&fontColor=E8FEFF&fontSize=38&fontAlignY=38&desc=COMPUTER%20SCIENCE%20STUDENT%20%7C%20DEVELOPER&descAlignY=60&descSize=15&animation=fadeIn" width="100%" alt="Yuvraj profile banner"/>
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student+%26+Developer;Building+projects+that+solve+real+problems;Learning+%7C+Building+%7C+Improving" alt="Animated introduction"/>
-</a>
+\<div align="center">
 
-<p>
-  <a href="https://github.com/yuvrajsdodiya"><img src="https://img.shields.io/github/followers/yuvrajsdodiya?style=for-the-badge&logo=github&label=FOLLOWERS&color=00B8C4&labelColor=080D12" alt="GitHub followers"/></a>
-  <a href="https://github.com/yuvrajsdodiya?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-00E5FF?style=for-the-badge&logo=github&logoColor=00E5FF&labelColor=080D12" alt="Repositories"/></a>
-</p>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00FF41&height=180&section=header&text=SYSTEM%20ONLINE&fontSize=45&fontColor=00FF41&animation=fadeIn&fontAlignY=35](https://capsule-render.vercel.app/api?type=waving\&color=0:000000,50:003300,100:00FF41\&height=180\&section=header\&text=SYSTEM%20ONLINE\&fontSize=45\&fontColor=00FF41\&animation=fadeIn\&fontAlignY=35)" width="100%" />
 
-</div>
+# `> Hello, World! I'm yuvrajsdodiya`
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=B.Tech+Computer+Science+Student;C%2B%2B+%7C+Data+Structures+%26+Algorithms;Competitive+Programming+Enthusiast;Building+Projects+%7C+Learning+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&duration=3000\&pause=1000\&color=00FF41\&center=true\&vCenter=true\&width=600\&lines=B.Tech+Computer+Science+Student;C%2B%2B+%7C+Data+Structures+%26+Algorithms;Competitive+Programming+Enthusiast;Building+Projects+%7C+Learning+Every+Day)" alt="Typing SVG" />
+
+\<br/>
+
+\
+
+
+\</div>
 
 ---
 
-## 🧠 About Me
+## `> whoami`
 
-Hey! I'm **Yuvraj Singh Dodiya**, a Computer Science student and developer interested in building practical software and understanding how technology works.
+```bash
+┌──(yuvrajsdodiya㉿github)-[~]
+└─$ whoami
 
-I enjoy learning by building projects, experimenting with new tools, and improving my problem-solving skills.
-
-- 🎓 Pursuing Computer Science and Engineering
-- 💻 Strengthening my programming and software development fundamentals
-- 🌱 Currently focused on C++, Data Structures & Algorithms, and web development
-- 🚀 Interested in full-stack development, backend systems, and AI
-- ⚡ I believe in learning by building, breaking, and improving
-
-## ⚡ Developer Snapshot
-
-```yaml
-name: Yuvraj Singh Dodiya
-role: Computer Science Student & Developer
-
-core_interests:
-  - Software Development
-  - Data Structures & Algorithms
-  - Full Stack Development
-  - Backend Engineering
-  - AI and Model Evaluation
-
-current_focus:
-  - C++ and problem solving
-  - React and TypeScript
-  - Node.js and PostgreSQL
-  - Building practical projects
-
-builder_mode: Always ON
+Computer Science & Engineering Student
+Aspiring Software Engineer
+DSA & Competitive Programming Enthusiast
 ```
 
-## 🌐 Connect With Me
+- 🎓 Pursuing B.Tech in Computer Science & Engineering.
+- 💻 Primarily coding in C++.
+- 🧠 Practising Data Structures and Algorithms.
+- ⚡ Interested in problem-solving and algorithmic thinking.
+- 🌱 Continuously learning and building new things.
+- 🎯 Goal: Become a strong software engineer.
 
-<p align="left">
-  <a href="https://github.com/yuvrajsdodiya">
-    <img src="https://img.shields.io/badge/GitHub-yuvrajsdodiya-080D12?style=for-the-badge&logo=github&logoColor=00E5FF" alt="GitHub"/>
-  </a>
-</p>
+---
 
-<!-- Add your LinkedIn, portfolio, and professional email when you are ready. -->
+## `> tech_stack --list`
 
-## 🧰 Tech Stack
+### Languages
 
-### 💻 Programming Languages
+\<img src="[https://skillicons.dev/icons?i=cpp,c,python,java&theme=dark](https://skillicons.dev/icons?i=cpp,c,python,java\&theme=dark)" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,js,ts,python&theme=dark" alt="C++, JavaScript, TypeScript, Python"/>
-</p>
+### Tools & Development
 
-### 🌐 Web Development
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,linux\&theme=dark)" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,html,css,vite&theme=dark" alt="React, Node.js, HTML, CSS, Vite"/>
-</p>
+---
 
-### 🗄️ Database & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,git,github,vscode,postman&theme=dark" alt="PostgreSQL, Git, GitHub, VS Code, Postman"/>
-</p>
-
-> Edit this section to keep only technologies you actively use or are currently learning.
-
-## 🧩 Core Expertise & Learning
-
-| Domain | Current focus | What I'm working on |
-|---|---|---|
-| Programming | Building fundamentals | C++, logic, problem solving |
-| Data Structures & Algorithms | Consistent practice | Algorithms and coding problems |
-| Frontend Development | Learning & building | React, TypeScript, responsive UI |
-| Backend Engineering | Learning & building | Node.js, APIs, authentication |
-| Databases | Practical learning | PostgreSQL and data modelling |
-| AI Evaluation | Exploring | Python and evaluation of AI on real-world data |
-
-## 🚀 Featured Projects
-
-### 📦 PKG EMI
-An EMI management application concept focused on calculators, customer management, quotations, and subscription-based access.
-
-### ⚽ FootyUV
-A football-focused web platform inspired by modern live-score and football news experiences.
-
-### 🤖 FootyEval
-An AI evaluation project exploring how AI models handle real-world football data and analytical tasks.
-
-<p align="center">
-  <a href="https://github.com/yuvrajsdodiya?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Repositories-00E5FF?style=for-the-badge&logo=github&logoColor=00E5FF&labelColor=080D12" alt="Explore all repositories"/>
-  </a>
-</p>
-
-<!-- Replace the project descriptions above with repository links once the corresponding repositories are public. -->
-
-## 🎯 Current Focus
+## `> current_mission`
 
 ```text
-LEARNING
-  ├── C++ and Data Structures & Algorithms
-  ├── Problem solving
-  ├── React and TypeScript
-  └── Backend development
-
-BUILDING
-  ├── Practical full-stack applications
-  ├── Football data and AI evaluation projects
-  └── Better development workflows
-
-IMPROVING
-  ├── Software engineering fundamentals
-  ├── Writing clean, maintainable code
-  └── Technical communication
+[+] Mastering Data Structures & Algorithms
+[+] Improving Competitive Programming skills
+[+] Solving LeetCode problems consistently
+[+] Strengthening C++ fundamentals
+[+] Building practical software projects
+[ ] Exploring Open Source contributions
+[ ] Learning System Design
 ```
-
-## 📊 GitHub Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yuvrajsdodiya&show_icons=true&hide_border=true&bg_color=05070D&title_color=00E5FF&text_color=D4F7FA&icon_color=00B8C4&include_all_commits=true" height="170" alt="GitHub statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yuvrajsdodiya&layout=compact&hide_border=true&bg_color=05070D&title_color=00E5FF&text_color=D4F7FA" height="170" alt="Top languages"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=yuvrajsdodiya&hide_border=true&background=05070D&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=D4F7FA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8AA6AA" width="75%" alt="Contribution streak"/>
-</div>
-
-## 🐍 Contribution Graph
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yuvrajsdodiya/yuvrajsdodiya/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yuvrajsdodiya/yuvrajsdodiya/output/github-snake.svg"/>
-    <img src="https://raw.githubusercontent.com/yuvrajsdodiya/yuvrajsdodiya/output/github-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
-  </picture>
-</div>
 
 ---
 
-<div align="center">
+## `> dsa_and_competitive_programming`
 
-### "Build with curiosity. Improve with consistency."
+My focus is on understanding problem-solving patterns rather than memorising solutions.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=105&color=0:00E5FF,55:073642,100:05070D" width="100%" alt="Footer"/>
+| Topic                    | Status     |
+| ------------------------ | ---------- |
+| Arrays                   | Practising |
+| Sorting & Searching      | Practising |
+| Binary Search            | Practising |
+| Two Pointers             | Learning   |
+| Sliding Window           | Learning   |
+| Linked Lists             | Practising |
+| Recursion & Backtracking | Upcoming   |
+| Trees & Graphs           | Upcoming   |
+| Dynamic Programming      | Upcoming   |
+| Disjoint Set Union       | Exploring  |
 
-</div>
+### Coding Profiles
+
+
+
+
+
+
+
+---
+
+## `> github_statistics`
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=yuvrajsdodiya&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000](https://github-readme-stats.vercel.app/api?username=yuvrajsdodiya\&show_icons=true\&theme=chartreuse-dark\&hide_border=true\&bg_color=000000)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=yuvrajsdodiya&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=000000](https://github-readme-stats.vercel.app/api/top-langs/?username=yuvrajsdodiya\&layout=compact\&theme=chartreuse-dark\&hide_border=true\&bg_color=000000)" />
+
+\<br/>\<br/>
+
+\<img width="70%" src="[https://streak-stats.demolab.com?user=yuvrajsdodiya&theme=chartreuse-dark&hide_border=true&background=000000](https://streak-stats.demolab.com?user=yuvrajsdodiya\&theme=chartreuse-dark\&hide_border=true\&background=000000)" />
+
+\</div>
+
+---
+
+## `> contribution_activity`
+
+\<div align="center">
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=yuvrajsdodiya&bg_color=000000&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=yuvrajsdodiya\&bg_color=000000\&color=00FF41\&line=00FF41\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
+
+\</div>
+
+---
+
+## `> contribution_snake`
+
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/yuvrajsdodiya/yuvrajsdodiya/output/github-snake-dark.svg](https://raw.githubusercontent.com/yuvrajsdodiya/yuvrajsdodiya/output/github-snake-dark.svg)" alt="GitHub contribution snake animation" width="100%" />
+
+\</div>
+
+---
+
+## `> connect_with_me`
+
+\<div align="center">
+
+\<a href="[https://github.com/yuvrajsdodiya](https://github.com/yuvrajsdodiya)"> \<img src="[https://img.shields.io/badge/GitHub-00FF41?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/GitHub-00FF41?style=for-the-badge\&logo=github\&logoColor=black)" /> \</a>
+
+\<!-- Add your LinkedIn and email links here -->
+
+\</div>
+
+---
+
+\<div align="center">
+
+```text
+╔══════════════════════════════════════════════╗
+║                                              ║
+║   "Consistency beats intensity."             ║
+║                                              ║
+║   STATUS: ALWAYS LEARNING                    ║
+║   SESSION: ACTIVE                            ║
+║                                              ║
+╚══════════════════════════════════════════════╝
+```
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003300,100:000000&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00FF41,50:003300,100:000000\&height=100\&section=footer)" width="100%" />
+
+\</div>
+
