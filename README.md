@@ -48,14 +48,14 @@ Hey! I'm **Yuvraj Singh Dodiya**, a Computer Science student and developer inter
 
 ## 🚀 Featured Projects
 
-### 📦 PKG EMI
-An EMI management application concept focused on calculators, customer management, quotations, and subscription-based access.
+### ⚽ UVCL
+A football-focused web platform for UEFA Champions League season 2024-2025 inspired by modern live-score and football news experiences.
 
 ### ⚽ FootyUV
 A football-focused web platform inspired by modern live-score and football news experiences.
 
-### 🤖 FootyEval
-An AI evaluation project exploring how AI models handle real-world football data and analytical tasks.
+### 🤖 VerityBrand
+An AI evaluation project exploring how AI models handle false data and checking if content is made with the help of AI.
 
 <p align="center"><a href="https://github.com/yuvrajsdodiya?tab=repositories"><img src="https://img.shields.io/badge/Explore%20All%20Repositories-00E5FF?style=for-the-badge&logo=github&labelColor=080D12" alt="Explore repositories"/></a></p>
 
